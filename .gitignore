@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IPython Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv311/
+venv/
+.venv/
+env/
+ENV/
+
+# Large Datasets & Archives
+dataset.zip
+dataset_2/
+dataset_2_split/
+yolo_dataset/
+
+# Deep Learning Model Weights & Checkpoints (Prevent GitHub 100MB size limit errors)
+*.h5
+*.pt
+runs/
+
+# Temporary assets, cache, and local output files
+temp_assets/
+*.pdf
+confusion_matrix.png
+roc_curve.png
+.vscode/
+.idea/
+.DS_Store
